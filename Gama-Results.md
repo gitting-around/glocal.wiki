@@ -1,4 +1,4 @@
-Welcome to the glocal wiki!
+# Welcome to the GLOCAL wiki!
 
 In this page we report on the results of the simulations performed for all combinations of the following parameters:
 
@@ -10,6 +10,29 @@ In this page we report on the results of the simulations performed for all combi
 
 Results are over these metrics: mission duration, #messages, #requests to planner, #completed tasks, #missions completed, #fails.
 
+## Communication range = 20m
+
+### 3D plots
+
+### 2D plots
+
+## Communication range = 50m
+
+### 3D plots
+
+### 2D plots
+
+## Communication range = 100m
+
+### 3D plots
+
+### 2D plots
+
+## Communication range = Infinite
+
+### 3D plots
+
+### 2D plots
 
 ------UNDER CONSTRUCTION------
 
