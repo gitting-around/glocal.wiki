@@ -14,6 +14,15 @@ Results are over these metrics: mission duration, #messages, #requests to planne
 
 ### 3D plots
 
+[X,Y] = meshgrid(1:0.5:10,1:20);
+
+Z = sin(X) + cos(Y);
+
+surf(X,Y,Z);
+
+
+fig2plotly(gcf, 'TreatAs', 'surf');
+
 ### 2D plots
 
 ## Communication range = 50m
